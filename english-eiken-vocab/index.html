@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#060a12">
+  <meta name="description" content="英検5級〜1級まで全7クラス対応！英日・日英4択と、例文の空欄に入る形を選ぶクラス別復習モード（全単語タップ辞書・全文発音ヒント搭載）でサクサク鍛える無料英検単語アプリ。">
+  <title>クラス別！英検単語！— 5級〜1級 全7クラス対応</title>
+  <link rel="icon" type="image/png" href="./eiken_vocab_icon.png">
+  <script type="module" crossorigin src="./assets/index-DFyKG7HU.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CrAEatVI.css">
+</head>
+<body>
+  <div id="stage-viewport">
+    <div id="app">
+
+      <!-- ============================================================
+           VIEW 1: ホーム画面（7クラス選択 × 3モード切替 × 30語単元一覧）
+           ============================================================ -->
+      <div id="homeView" class="view-screen">
+        <nav class="home-portal-nav">
+          <a href="../index.html" class="portal-back-btn" title="中学英語 学習支援ポータルサイトへ戻る">
+            <span>🏠</span> ホームページに戻る
+          </a>
+          <div class="home-top-actions">
+            <button type="button" class="header-action-btn" id="btnOpenHelp">
+              <span style="color:#f43f5e; font-weight:900;">？</span> 使い方
+            </button>
+            <button type="button" class="header-action-btn" id="btnOpenStats">
+              <span>📊</span> 記録
+            </button>
+          </div>
+        </nav>
+
+        <!-- ヒーローバナー -->
+        <section class="hero-banner">
+          <div class="hero-icon-box" id="heroIconBox">
+            <img src="./eiken_vocab_icon.png" alt="クラス別！英検単語！ アイコン" class="hero-icon-img">
+            <span class="hero-sub-badge" id="heroGradePill">5級〜1級</span>
+          </div>
+          <div class="hero-info">
+            <div class="hero-pills">
+              <span class="hero-tag-pill">📖 英検対策・全7クラス</span>
+              <span class="hero-rank-pill" id="homeTotalMasteredPill">👑 習得 0 語</span>
+            </div>
+            <h1 class="app-main-title">クラス別！英検単語！</h1>
+            <p class="app-sub-title">5級〜1級・30語単元 × 文脈穴埋め復習</p>
+            <p class="hero-desc">
+              目指す級を選んで<strong>1回10問</strong>でサクサク暗記！英日・日英で覚えた単語は、本番形式の<strong>「例文穴埋め復習モード」</strong>（タップ辞書＆発音ヒント付き）で完璧に定着できます。
+            </p>
+          </div>
+        </section>
+
+        <!-- 連続ログイン＆学習カレンダー -->
+        <section class="login-streak-section">
+          <button type="button" class="login-streak-card" id="btnOpenCalendar" aria-label="学習カレンダーを開く">
+            <div class="streak-card-left">
+              <div class="streak-cal-badge">
+                <span class="cal-icon">📅</span>
+                <span class="cal-today-count" id="calTodayBadge">今日</span>
+              </div>
+              <div class="streak-card-texts">
+                <div class="streak-main-title">
+                  <span>🔥</span>
+                  <strong id="streakDaysText">連続 1 日</strong> ログイン！
+                  <span class="streak-sub-pill" id="totalLoginDaysPill">累計 1 日</span>
+                </div>
+                <p class="streak-sub-hint" id="streakSubHint">📅 タップして学習カレンダーを表示（今日: 0問回答）</p>
+              </div>
+            </div>
+            <span class="streak-arrow-btn">カレンダー →</span>
+          </button>
+        </section>
+
+        <!-- 7クラス選択タブ（赤ネオン枠・5級〜1級） -->
+        <section class="grade-select-section">
+          <div class="section-heading-row">
+            <h2 class="section-heading">🎯 ステップ1：挑戦するクラス（級）を選ぶ</h2>
+            <span class="today-count-pill" id="todayCountPill">今日: 0問回答</span>
+          </div>
+          <div class="grade-tabs-nav" id="gradeTabsNav" role="tablist" aria-label="英検クラス選択"></div>
+          <div class="grade-info-bar" id="gradeInfoBar"></div>
+        </section>
+
+        <!-- 3つの学習モード切替（英日 / 日英 / クラス別復習） -->
+        <section class="mode-select-section">
+          <h2 class="section-heading" style="margin-bottom:8px;">⚡ ステップ2：モードを選んでスタート！</h2>
+          <div class="mode-switch-grid" id="modeSwitchGrid">
+            <button type="button" class="mode-tab-card is-active" data-mode="ej">
+              <span class="mode-tab-badge">インプット基本</span>
+              <strong class="mode-tab-title">🔤 英 → 日モード</strong>
+              <span class="mode-tab-sub" id="modeEjStat">英単語を見て意味を選ぶ</span>
+            </button>
+            <button type="button" class="mode-tab-card" data-mode="je">
+              <span class="mode-tab-badge">アウトプット強化</span>
+              <strong class="mode-tab-title">💡 日 → 英モード</strong>
+              <span class="mode-tab-sub" id="modeJeStat">日本語から英単語を選ぶ</span>
+            </button>
+            <button type="button" class="mode-tab-card mode-tab-review" data-mode="rev">
+              <span class="mode-tab-badge review-badge">大問1実戦・辞書＆音声ヒント</span>
+              <strong class="mode-tab-title">📝 クラス別 復習モード</strong>
+              <span class="mode-tab-sub" id="modeRevStat">解いた単語を例文 ( ) 穴埋めで総復習</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- クラス別復習モードパネル or 30語単元一覧グリッド -->
+        <section class="units-section" id="unitsSection"></section>
+
+        <!-- 姉妹アプリ宣伝枠 -->
+        <div id="sister-apps-promo" data-current-app="english-eiken-vocab"></div>
+
+        <footer class="app-footer">
+          <p>© 2026 雨川の旦那 / 『クラス別！英検単語！』</p>
+        </footer>
+      </div>
+
+      <!-- ============================================================
+           VIEW 2: クイズ実行画面（上部固定ヘッダー ＋ 下部独立スクロール）
+           ============================================================ -->
+      <div id="quizView" class="view-screen sub-fixed-screen hidden">
+        <header class="quiz-topbar" id="quizTopbar"></header>
+        <main class="quiz-scroll-area" id="quizScrollArea"></main>
+      </div>
+
+      <!-- ============================================================
+           VIEW 3: 10問結果 ＆「間違えた単語に再度挑戦」画面
+           ============================================================ -->
+      <div id="resultView" class="view-screen sub-fixed-screen hidden">
+        <header class="quiz-topbar" id="resultTopbar"></header>
+        <main class="quiz-scroll-area" id="resultScrollArea"></main>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ============================================================
+       グローバルオーバーレイ群（body直下マウント・z-index: 99999）
+       ============================================================ -->
+
+  <!-- 1. 右スライドイン全単語タップ辞書ドロワー（連鎖ジャンプ対応） -->
+  <div id="dictDrawerBackdrop" class="drawer-backdrop hidden">
+    <div class="dict-drawer" id="dictDrawerCard">
+      <div class="dict-header">
+        <div class="dict-header-left">
+          <button type="button" class="dict-back-btn hidden" id="btnDictBack">← 戻る</button>
+          <span class="dict-header-label">📖 全単語タップ辞書</span>
+        </div>
+        <button type="button" class="overlay-close-btn" id="btnCloseDict" aria-label="辞書を閉じる">✕</button>
+      </div>
+      <div class="dict-body">
+        <div class="dict-word-row">
+          <div class="dict-word-text" id="dictWord">word</div>
+          <button type="button" class="dict-speak-btn" id="btnDictSpeak">🔊 発音</button>
+        </div>
+        <div class="dict-base-hint hidden" id="dictBaseHint">原形: ...</div>
+        <div class="dict-pos-row" id="dictPosRow"></div>
+        <div class="dict-meanings-box">
+          <div class="dict-section-label">意味</div>
+          <ul class="dict-meanings-list" id="dictMeaningsList"></ul>
+        </div>
+        <div class="dict-example-box hidden" id="dictExampleBox">
+          <div class="dict-example-header">
+            <span class="dict-section-label">💬 例文（単語タップで辞書ジャンプ）</span>
+            <button type="button" class="dict-mini-speak-btn" id="btnDictExampleSpeak">🔊 例文</button>
+          </div>
+          <div class="dict-example-en" id="dictExampleEn"></div>
+          <div class="dict-example-ja" id="dictExampleJa"></div>
+        </div>
+        <div class="dict-phrases-box hidden" id="dictPhrasesBox">
+          <div class="dict-section-label">🔗 よく使う連語・熟語</div>
+          <div class="dict-phrases-list" id="dictPhrasesList"></div>
+        </div>
+        <div class="dict-note-box hidden" id="dictNoteBox">
+          <div class="dict-section-label">💡 ポイント</div>
+          <p id="dictNoteText"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. 使い方ガイドシート -->
+  <div id="helpSheetBackdrop" class="overlay-backdrop hidden">
+    <div class="bottom-sheet">
+      <div class="sheet-header">
+        <div>
+          <span class="sheet-pill">STUDY GUIDE</span>
+          <h3 class="sheet-title">💡 『クラス別！英検単語！』の使い方</h3>
+        </div>
+        <button type="button" class="overlay-close-btn" id="btnCloseHelp" aria-label="閉じる">✕</button>
+      </div>
+      <div class="sheet-body help-stack">
+        <div class="help-card">
+          <h4>🎯 ① 5級〜1級まで目指すクラスを選択！</h4>
+          <p>各クラスとも<strong>30語ずつ1単元</strong>に分かれており、1回のプレイは<strong>時間制限なしの10問4択</strong>です。「未回答 ＞ 間違えた単語 ＞ 解けた回数が少ない単語」の順で自動出題されるため、3回遊ぶだけで単元の全30語を無駄なく網羅できます。</p>
+        </div>
+        <div class="help-card">
+          <h4>🔥 ② 間違えた単語はその場で即リトライ！</h4>
+          <p>10問解き終わった結果画面で、ミスした単語があれば<strong>「🔥 間違えた単語に再度挑戦！」</strong>ボタンが登場します。うろ覚えの単語をその日のうちに100%潰せます。</p>
+        </div>
+        <div class="help-card">
+          <h4>📝 ③ クラス別復習モード（例文穴埋め × 辞書 × 発音ヒント）</h4>
+          <p>英日・日英のどちらかで1度でも解いた単語は、自動的にその級の<strong>「復習モード」</strong>に登録されます！英検本番の大問1と同じ<strong>例文の ( 　 ) に入る形を選ぶ4択</strong>で出題され、分からない周辺単語をタップで調べられる<strong>「📖 全単語タップ辞書」</strong>と、完成した1文を耳で聴ける<strong>「🔊 発音からヒント」</strong>も使えます。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. クラス別 学習記録シート -->
+  <div id="statsSheetBackdrop" class="overlay-backdrop hidden">
+    <div class="bottom-sheet">
+      <div class="sheet-header">
+        <div>
+          <span class="sheet-pill">EIKEN VOCAB RECORD</span>
+          <h3 class="sheet-title">📊 クラス別 習得レポート</h3>
+        </div>
+        <button type="button" class="overlay-close-btn" id="btnCloseStats" aria-label="閉じる">✕</button>
+      </div>
+      <div class="sheet-body" id="statsSheetBody"></div>
+    </div>
+  </div>
+
+  <!-- 4. 学習カレンダーシート -->
+  <div id="calendarSheetBackdrop" class="overlay-backdrop hidden">
+    <div class="bottom-sheet">
+      <div class="sheet-header">
+        <div>
+          <span class="sheet-pill" style="background:rgba(245,158,11,0.2); color:#fcd34d;">STUDY CALENDAR</span>
+          <h3 class="sheet-title">📅 学習記録カレンダー</h3>
+          <p class="sheet-sub" id="calModalSub">🔥 連続 1 日ログイン中！</p>
+        </div>
+        <button type="button" class="overlay-close-btn" id="btnCloseCalendar" aria-label="閉じる">✕</button>
+      </div>
+      <div class="sheet-body" id="calendarSheetBody"></div>
+    </div>
+  </div>
+
+  <!-- 5. 単元内30語一覧プレビューシート -->
+  <div id="unitWordsSheetBackdrop" class="overlay-backdrop hidden">
+    <div class="bottom-sheet">
+      <div class="sheet-header">
+        <div>
+          <span class="sheet-pill" id="unitSheetBadge">UNIT WORDS</span>
+          <h3 class="sheet-title" id="unitSheetTitle">単元単語リスト（30語）</h3>
+        </div>
+        <button type="button" class="overlay-close-btn" id="btnCloseUnitWords" aria-label="閉じる">✕</button>
+      </div>
+      <div class="sheet-body" id="unitWordsSheetBody"></div>
+    </div>
+  </div>
+
+  <!-- 6. 忍者AdMax 結果ポップアップ広告モーダルホスト（body直下・z-index: 99999） -->
+  <div id="adModalHost"></div>
+
+  <script src="https://amagawa-stadio.github.io/promo/promo-widget.js?v=20261203_v12" defer></script>
+</body>
+</html>

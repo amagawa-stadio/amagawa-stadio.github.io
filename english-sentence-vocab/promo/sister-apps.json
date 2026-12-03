@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-03",
   "heading": "＼ 雨川の旦那 学習アプリシリーズ ／",
   "apps": [
+    {
+      "id": "english-eiken-vocab",
+      "isNew": true,
+      "badgeText": "NEW",
+      "title": "クラス別！英検単語！",
+      "subtitle": "5級〜1級 全7クラス15,030語！例文穴埋め復習＆辞書対応",
+      "borderColor": "#f59e0b",
+      "icon": "https://amagawa-stadio.github.io/promo/icons/eiken_vocab_icon.png?v=20261203",
+      "localIcon": "promo/icons/eiken_vocab_icon.png",
+      "url": "https://amagawa-stadio.github.io/english-eiken-vocab/"
+    },
+    {
+      "id": "english-social-textbook",
+      "isNew": true,
+      "badgeText": "NEW",
+      "title": "英文で社会基礎！",
+      "subtitle": "ふりがな＆赤シート完備！英語で読んで覚える中学社会50章",
+      "borderColor": "#10b981",
+      "icon": "https://amagawa-stadio.github.io/promo/icons/social_textbook_icon.png",
+      "localIcon": "promo/icons/social_textbook_icon.png",
+      "url": "https://amagawa-stadio.github.io/english-social-textbook/"
+    },
     {
       "id": "english-mystery",
       "isNew": true,
