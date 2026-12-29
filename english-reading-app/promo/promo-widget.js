@@ -9,12 +9,23 @@
  */
 (function () {
   const REMOTE_JSON_URL = 'https://amagawa-stadio.github.io/promo/sister-apps.json';
-  const CACHE_KEY = 'amakawa_sister_apps_promo_v12';
+  const CACHE_KEY = 'amakawa_sister_apps_promo_v13';
 
   const FALLBACK_DATA = {
-    updatedAt: '2026-12-03',
+    updatedAt: '2026-12-29',
     heading: '＼ 雨川の旦那 学習アプリシリーズ ／',
     apps: [
+      {
+        id: 'english-eiken-listening',
+        isNew: true,
+        badgeText: 'NEW',
+        title: 'クラス別！英検リスニング！',
+        subtitle: '5級〜1級 全7クラス315問＆専用イラスト210枚！対訳＆辞書対応',
+        borderColor: '#2dd4bf',
+        icon: 'https://amagawa-stadio.github.io/promo/icons/eiken_listening_icon.png?v=20261229',
+        localIcon: 'promo/icons/eiken_listening_icon.png',
+        url: 'https://amagawa-stadio.github.io/english-eiken-listening/'
+      },
       {
         id: 'english-eiken-vocab',
         isNew: true,

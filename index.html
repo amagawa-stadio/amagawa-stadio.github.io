@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="Ehu1_O1uStzk_LUEzhnpEGtMduFdCaNV1U-RFe1hh24" />
-    <meta name="description" content="中学英語の「単語」「長文」「文法」「リスニング」「エンタメ」を完全網羅した無料の学習Webアプリポータルサイト。クラス別英検単語（5級〜1級・15,030語）、英文で社会基礎、英文で謎解き、段階別並べ替え英文法、段階別英語リスニング、段階別中学英語長文、例文で英単語、教科書単語で楽しく英語力アップ！">
+    <meta name="description" content="中学英語の「単語」「長文」「文法」「リスニング」「エンタメ」を完全網羅した無料の学習Webアプリポータルサイト。クラス別英検リスニング（5級〜1級・315問）、クラス別英検単語（15,030語）、英文で社会基礎、英文で謎解き、段階別並べ替え英文法、段階別英語リスニング、段階別中学英語長文、例文で英単語、教科書単語で楽しく英語力アップ！">
     <title>中学英語 学習支援ポータルサイト | 雨川の旦那</title>
     <meta name="theme-color" content="#07090e">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -39,6 +39,16 @@
                 <li class="news-item">
                     <button type="button" class="news-item-btn" aria-expanded="false">
                         <span class="news-meta">
+                            <span class="news-date">2026.12.29</span>
+                            <span class="news-tag news-tag-new">NEW</span>
+                        </span>
+                        <span class="news-text">「🎧 リスニング」タブに新アプリ『クラス別！英検リスニング！』（5級〜1級・全7クラス・合計315問／専用イラスト210枚！）を公開しました！全クラスに「📢 説明文」「💬 イラスト＋会話」「🖼️ イラスト内容一致（番号のみ表示の本番音声4択）」の3タイプ×15問を収録。速度変更・放送回数切替に加え、回答後は根拠ハイライト付きサンドイッチ対訳＆全単語タップ辞書・1文リピート再生で完璧に復習できます！</span>
+                        <span class="news-chevron" aria-hidden="true">▼</span>
+                    </button>
+                </li>
+                <li class="news-item">
+                    <button type="button" class="news-item-btn" aria-expanded="false">
+                        <span class="news-meta">
                             <span class="news-date">2026.12.03</span>
                             <span class="news-tag news-tag-new">NEW</span>
                         </span>
@@ -53,16 +63,6 @@
                             <span class="news-tag news-tag-new">NEW</span>
                         </span>
                         <span class="news-text">「🪜 長文」タブに新アプリ『英文で社会基礎！— 英語で読んで覚える 中学歴史・地理・公民』（全50章）を公開しました！すべての重要語句にふりがな付き漢字と「🔴 赤シート暗記」を搭載し、英語を読み解きながら入試必須の社会知識も同時に定着できます！あわせてトップページの各アプリカードをワンタップで始めやすいコンパクト開閉式（▽）にリニューアルしました！</span>
-                        <span class="news-chevron" aria-hidden="true">▼</span>
-                    </button>
-                </li>
-                <li class="news-item">
-                    <button type="button" class="news-item-btn" aria-expanded="false">
-                        <span class="news-meta">
-                            <span class="news-date">2026.11.23</span>
-                            <span class="news-tag news-tag-new">NEW</span>
-                        </span>
-                        <span class="news-text">新カテゴリ「🎭 エンタメ」タブを新設し、新アプリ『英文で謎解き！— 鶴川えいなの放課後ミステリー』（全100問）を公開しました！英語の証言とパステルカラー証拠イラストから日常の謎を解明！Rank 3でヒント英語化、Rank 4で選択肢英語化、Rank 5で質問文まで完全オール英語へステップアップでき、全単語タップ辞書・1文翻訳・探偵の通り名コレクションも搭載しています！</span>
                         <span class="news-chevron" aria-hidden="true">▼</span>
                     </button>
                 </li>
@@ -89,6 +89,7 @@
                 <span class="cat-tab-label">文法</span>
             </button>
             <button type="button" class="cat-tab-btn" id="tab-listening" role="tab" aria-selected="false" aria-controls="panel-listening" data-tab="listening">
+                <span class="cat-tab-new-pill">NEW</span>
                 <span class="cat-tab-icon" aria-hidden="true">🎧</span>
                 <span class="cat-tab-label">リスニング</span>
             </button>
@@ -382,8 +383,43 @@
                 <span class="category-icon">🎧</span> リスニング (Listening)
             </h2>
             <p class="category-desc">
-                習った文法だけで「耳から」英語をステップアップ！高校入試・英検形式の実戦リスニングから、思わず笑えるおまけコントまで楽しく聴き取れます。
+                目的に合わせて選べる2つのリスニング学習ツール！「英検5級〜1級のクラス別・本番形式演習（全315問・イラスト210枚）」と「習った文法だけで耳から1段ずつ上がる段階別リスニング」を使い分けられます。
             </p>
+
+            <!-- クラス別！英検リスニング！（メインNEWカード） -->
+            <article class="app-card neon-card-listening" style="margin-bottom: 1.5rem;">
+                <div class="app-card-top">
+                    <div class="app-icon-wrapper">
+                        <img src="promo/icons/eiken_listening_icon.png?v=20261229" alt="クラス別！英検リスニング！ 鶴川えいなアイコン" class="app-icon-img">
+                    </div>
+                    <div class="app-card-main-col">
+                        <div class="app-card-title-row">
+                            <h3>クラス別！英検リスニング！</h3>
+                            <div class="app-badges">
+                                <span class="badge badge-rose">🆕 NEW</span>
+                                <span class="badge badge-cyan">5級〜1級・315問</span>
+                            </div>
+                        </div>
+                        <div class="app-card-action">
+                            <a href="english-eiken-listening/index.html?v=20261229a" class="btn btn-neon-listening">
+                                <span>▶ 英検リスニングで勉強する</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="app-card-details">
+                    <p class="app-lead-line"><strong>英検5級〜1級の全7クラスを網羅！優しい絵本調イラスト210枚付きの本番形式リスニング！</strong>全クラスに「📢 説明文」「💬 イラスト＋会話」「🖼️ イラスト内容一致（音声4択）」の3タイプ×各15問（合計315問）を収録しています。</p>
+                    <ul class="app-features">
+                        <li>🖼️ <strong>全210枚の専用イラスト</strong>：級ごとの話題・専門性に合わせたパステル水彩シーンイラストで直感的に聴き取り練習</li>
+                        <li>🎧 <strong>英検本番仕様の音声コントロール</strong>：タイプ③は番号のみ表示＆4文音声再生。速度（0.8x / 1.0x / 1.2x）・回数（1回 / 2回）変更対応</li>
+                        <li>🥪 <strong>根拠ハイライト対訳 ＆ 全単語タップ辞書</strong>：回答後に正解根拠セリフを強調表示し、1文リピート再生と単語辞書で徹底復習</li>
+                        <li>📅 <strong>未クリア絞り込み ＆ 学習カレンダー</strong>：連続ログイン記録とクラス別攻略レポートで毎日の耳トレを楽しく継続</li>
+                    </ul>
+                </div>
+                <button type="button" class="app-card-expand-btn" aria-expanded="false" aria-label="クラス別！英検リスニング！の説明を表示">
+                    <span class="expand-chevron" aria-hidden="true">▽</span>
+                </button>
+            </article>
 
             <!-- 段階別！英語リスニング！ -->
             <article class="app-card neon-card-listening">

@@ -8,6 +8,14 @@
     <priority>1.0</priority>
   </url>
 
+  <!-- クラス別！英検リスニング！（5級〜1級 全7クラス・315問） -->
+  <url>
+    <loc>https://amagawa-stadio.github.io/english-eiken-listening/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
   <!-- クラス別！英検単語！（5級〜1級 全7クラス・15,030語） -->
   <url>
     <loc>https://amagawa-stadio.github.io/english-eiken-vocab/</loc>
