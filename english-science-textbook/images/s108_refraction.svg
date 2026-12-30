@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-label="光の屈折の図">
+  <defs>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrMint" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+
+  <rect width="720" height="440" rx="18" fill="#0f172a"/>
+  <rect x="2" y="2" width="716" height="436" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- タイトル -->
+  <rect x="155" y="16" width="410" height="38" rx="19" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+  <text x="360" y="42" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="19" font-weight="700" fill="#f8fafc">光の屈折（空気 → ガラス → 空気）</text>
+
+  <!-- ガラスブロック -->
+  <rect x="120" y="170" width="480" height="132" rx="6" fill="rgba(56,189,248,0.16)" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="148" y="200" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="16" font-weight="700" fill="#7dd3fc">ガラス（または水）</text>
+  <text x="148" y="156" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="16" font-weight="700" fill="#cbd5e1">空気（くうき）</text>
+  <text x="148" y="330" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="16" font-weight="700" fill="#cbd5e1">空気（くうき）</text>
+
+  <!-- 法線 1 (入射点 320,170) -->
+  <line x1="320" y1="78" x2="320" y2="255" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7 6"/>
+  <text x="320" y="72" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13" font-weight="700" fill="#cbd5e1">法線</text>
+
+  <!-- 法線 2 (出射点 392,302) -->
+  <line x1="392" y1="218" x2="392" y2="386" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7 6"/>
+
+  <!-- 延長線(曲がらなかった場合) -->
+  <line x1="320" y1="170" x2="480" y2="330" stroke="#64748b" stroke-width="2" stroke-dasharray="5 5"/>
+
+  <!-- 角度扇形: 入射角 (45°) -->
+  <path d="M 320 170 L 320 112 A 58 58 0 0 0 279 129 Z" fill="rgba(56,189,248,0.28)" stroke="#38bdf8" stroke-width="1.8"/>
+  <!-- 角度扇形: 屈折角 (~28.6°) -->
+  <path d="M 320 170 L 320 228 A 58 58 0 0 0 348 221 Z" fill="rgba(52,211,153,0.3)" stroke="#34d399" stroke-width="1.8"/>
+
+  <!-- 光路1: 空気 -> ガラス入射点 (220,70) -> (320,170) -->
+  <line x1="220" y1="70" x2="275" y2="125" stroke="#38bdf8" stroke-width="5" marker-end="url(#arrSky)"/>
+  <line x1="272" y1="122" x2="320" y2="170" stroke="#38bdf8" stroke-width="5"/>
+
+  <!-- 光路2: ガラス内部 (320,170) -> (392,302)  傾き約28.6° -->
+  <line x1="320" y1="170" x2="360" y2="243" stroke="#34d399" stroke-width="5" marker-end="url(#arrMint)"/>
+  <line x1="358" y1="240" x2="392" y2="302" stroke="#34d399" stroke-width="5"/>
+
+  <!-- 光路3: ガラス -> 空気出射 (392,302) -> (482,392) 元の入射光と平行 -->
+  <line x1="392" y1="302" x2="442" y2="352" stroke="#fbbf24" stroke-width="5" marker-end="url(#arrAmb)"/>
+  <line x1="439" y1="349" x2="482" y2="392" stroke="#fbbf24" stroke-width="5"/>
+
+  <!-- ラベル -->
+  <text x="275" y="106" text-anchor="end" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="15" font-weight="700" fill="#7dd3fc">入射角（大）</text>
+  <text x="342" y="252" text-anchor="start" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="15" font-weight="700" fill="#6ee7b7">屈折角（小）</text>
+
+  <!-- 右側ルール解説カード -->
+  <rect x="448" y="84" width="234" height="68" rx="12" fill="rgba(14,116,144,0.28)" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="565" y="110" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="14" font-weight="700" fill="#e0f2fe">空気 → ガラス</text>
+  <text x="565" y="135" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="14" font-weight="700" fill="#6ee7b7">入射角 ＞ 屈折角</text>
+
+  <rect x="468" y="318" width="214" height="62" rx="12" fill="rgba(120,53,15,0.34)" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="575" y="344" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="14" font-weight="700" fill="#fef3c7">ガラス → 空気</text>
+  <text x="575" y="366" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13" fill="#fde68a">もとの光と平行に出る！</text>
+
+  <!-- 境界点 -->
+  <circle cx="320" cy="170" r="6" fill="#f8fafc"/>
+  <circle cx="392" cy="302" r="6" fill="#f8fafc"/>
+
+  <!-- 下部まとめバー -->
+  <rect x="115" y="398" width="490" height="29" rx="14" fill="rgba(52,211,153,0.18)" stroke="#34d399" stroke-width="1.5"/>
+  <text x="360" y="418" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="15" font-weight="700" fill="#a7f3d0">境界面（きょうかいめん）をななめに通ると、光は折れ曲がって進む</text>
+</svg>

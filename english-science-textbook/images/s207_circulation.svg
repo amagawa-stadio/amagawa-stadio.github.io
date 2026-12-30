@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" width="720" height="410" role="img" aria-label="消化・吸収と血液循環（心臓の4部屋）">
+  <rect width="720" height="410" rx="18" fill="#0f172a"/>
+  <rect x="2" y="2" width="716" height="406" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+  <rect x="135" y="16" width="450" height="38" rx="19" fill="#1e293b" stroke="#fb7185" stroke-width="2"/>
+  <text x="360" y="42" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18.5" font-weight="700" fill="#f8fafc">消化・吸収と血液循環（心臓の4部屋）</text>
+  <rect x="34" y="76" width="310" height="270" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+  <text x="189" y="106" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="16.5" font-weight="700" fill="#fde68a">消化酵素と吸収のゴール</text>
+  <g font-family="Noto Sans JP, sans-serif" font-size="13.5" fill="#e2e8f0">
+    <text x="56" y="146" font-weight="700" fill="#7dd3fc">デンプン → ブドウ糖</text>
+    <text x="72" y="168" font-size="12" fill="#cbd5e1">（だ液のアミラーゼ等）</text>
+    <text x="56" y="204" font-weight="700" fill="#fda4af">タンパク質 → アミノ酸</text>
+    <text x="72" y="226" font-size="12" fill="#cbd5e1">（胃液のペプシン等）</text>
+    <text x="56" y="262" font-weight="700" fill="#fde68a">脂肪 → 脂肪酸＋モノグリセリド</text>
+    <text x="72" y="284" font-size="12" fill="#cbd5e1">（胆汁の助け＋すい液リパーゼ）</text>
+    <text x="189" y="320" text-anchor="middle" font-weight="700" fill="#6ee7b7">小腸の「柔毛」から吸収！</text>
+  </g>
+
+  <rect x="376" y="76" width="310" height="270" rx="14" fill="#1e293b" stroke="#fb7185" stroke-width="2"/>
+  <text x="531" y="106" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="16.5" font-weight="700" fill="#fda4af">心臓と2つの血液循環</text>
+  <rect x="442" y="132" width="84" height="62" rx="8" fill="#1e3a8a" stroke="#60a5fa" stroke-width="2"/>
+  <text x="484" y="168" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" font-weight="700" fill="#dbeafe">右心房</text>
+  <rect x="534" y="132" width="84" height="62" rx="8" fill="#7f1d1d" stroke="#fb7185" stroke-width="2"/>
+  <text x="576" y="168" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" font-weight="700" fill="#ffe4e6">左心房</text>
+  <rect x="442" y="202" width="84" height="68" rx="8" fill="#1e40af" stroke="#60a5fa" stroke-width="2"/>
+  <text x="484" y="241" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" font-weight="700" fill="#dbeafe">右心室</text>
+  <rect x="534" y="202" width="84" height="68" rx="8" fill="#991b1b" stroke="#fb7185" stroke-width="3"/>
+  <text x="576" y="241" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" font-weight="700" fill="#ffe4e6">左心室</text>
+  <text x="531" y="302" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="12.5" fill="#93c5fd">右：肺循環へ（静脈血）</text>
+  <text x="531" y="325" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="12.5" fill="#fda4af">左：体循環へ（動脈血・壁が厚い）</text>
+  <rect x="76" y="366" width="568" height="30" rx="15" fill="rgba(15,23,42,0.9)" stroke="#fb7185" stroke-width="1.4"/>
+  <text x="360" y="386" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">心臓から出る血管＝動脈 ／ 心臓に戻る血管＝静脈</text>
+</svg>

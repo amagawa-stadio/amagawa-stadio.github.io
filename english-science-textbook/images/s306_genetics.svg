@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" width="720" height="410" role="img" aria-label="メンデルの法則と遺伝の規則性">
+  <rect width="720" height="410" rx="18" fill="#0f172a"/>
+  <rect x="2" y="2" width="716" height="406" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+  <rect x="135" y="16" width="450" height="38" rx="19" fill="#1e293b" stroke="#a855f7" stroke-width="2"/>
+  <text x="360" y="42" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18.5" font-weight="700" fill="#f8fafc">メンデルの法則と遺伝の規則性</text>
+  <rect x="34" y="76" width="312" height="270" rx="14" fill="#1e293b" stroke="#a855f7" stroke-width="2"/>
+  <text x="190" y="106" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="16" font-weight="700" fill="#e9d5ff">純系どうし（AA × aa）</text>
+  <text x="190" y="142" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="14" fill="#fde68a">親：丸(AA) × しわ(aa)</text>
+  <text x="190" y="174" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="18" fill="#cbd5e1">↓</text>
+  <circle cx="190" cy="218" r="32" fill="#7c3aed" stroke="#e9d5ff" stroke-width="2.5"/>
+  <text x="190" y="225" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="20" font-weight="700" fill="#fff">Aa</text>
+  <text x="190" y="280" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="14" font-weight="700" fill="#a7f3d0">子はすべて「丸（Aa）」！</text>
+  <text x="190" y="308" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="12.5" fill="#cbd5e1">（顕性形質 A が表れる＝顕性の法則）</text>
+
+  <rect x="374" y="76" width="312" height="270" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+  <text x="530" y="106" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="16" font-weight="700" fill="#fde68a">孫の代（Aa × Aa）の比率</text>
+  <g transform="translate(430,130)">
+    <rect x="0" y="0" width="96" height="68" fill="#7c3aed" stroke="#e9d5ff" stroke-width="2"/>
+    <text x="48" y="42" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="20" font-weight="700" fill="#fff">AA</text>
+    <rect x="102" y="0" width="96" height="68" fill="#7c3aed" stroke="#e9d5ff" stroke-width="2"/>
+    <text x="150" y="42" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="20" font-weight="700" fill="#fff">Aa</text>
+    <rect x="0" y="74" width="96" height="68" fill="#7c3aed" stroke="#e9d5ff" stroke-width="2"/>
+    <text x="48" y="116" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="20" font-weight="700" fill="#fff">Aa</text>
+    <rect x="102" y="74" width="96" height="68" fill="#334155" stroke="#fbbf24" stroke-width="2"/>
+    <text x="150" y="116" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="20" font-weight="700" fill="#fde68a">aa</text>
+  </g>
+  <text x="530" y="308" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="16" font-weight="700" fill="#fde68a">丸 ： しわ ＝ 3 ： 1！</text>
+  <rect x="76" y="366" width="568" height="30" rx="15" fill="rgba(15,23,42,0.9)" stroke="#a855f7" stroke-width="1.4"/>
+  <text x="360" y="386" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">対の遺伝子が減数分裂で分かれて別々に入る＝分離の法則</text>
+</svg>

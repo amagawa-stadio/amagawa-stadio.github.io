@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="地層の断面と化石の図">
+  <rect width="720" height="420" rx="18" fill="#0f172a"/>
+  <rect x="2" y="2" width="716" height="416" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <rect x="170" y="16" width="380" height="38" rx="19" fill="#1e293b" stroke="#fb923c" stroke-width="2"/>
+  <text x="360" y="42" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="19" font-weight="700" fill="#f8fafc">地層の重なり・堆積岩・2つの化石</text>
+
+  <!-- 地層ブロック (x=48..428) -->
+  <!-- 地表の草 -->
+  <rect x="48" y="84" width="380" height="16" rx="4" fill="#16a34a"/>
+  <!-- れき岩 -->
+  <rect x="48" y="100" width="380" height="58" fill="#a16207"/>
+  <g fill="#d6d3d1" stroke="#57534e" stroke-width="1.5">
+    <ellipse cx="90" cy="126" rx="14" ry="10"/><ellipse cx="145" cy="136" rx="12" ry="9"/><ellipse cx="210" cy="122" rx="15" ry="11"/>
+    <ellipse cx="275" cy="134" rx="13" ry="10"/><ellipse cx="340" cy="124" rx="16" ry="10"/><ellipse cx="395" cy="138" rx="11" ry="8"/>
+  </g>
+  <!-- 砂岩 -->
+  <rect x="48" y="158" width="380" height="62" fill="#d97706"/>
+  <g fill="#fef3c7" opacity="0.55">
+    <circle cx="80" cy="180" r="2"/><circle cx="130" cy="196" r="2"/><circle cx="185" cy="176" r="2"/><circle cx="240" cy="202" r="2"/>
+    <circle cx="300" cy="184" r="2"/><circle cx="355" cy="198" r="2"/><circle cx="400" cy="178" r="2"/>
+  </g>
+  <!-- 火山灰 (かぎ層) -->
+  <rect x="48" y="220" width="380" height="30" fill="#cbd5e1"/>
+  <text x="238" y="240" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">火山灰の層（かぎ層）</text>
+  <!-- 泥岩・化石 -->
+  <rect x="48" y="250" width="380" height="84" fill="#475569"/>
+  <!-- アンモナイト -->
+  <g transform="translate(145,292)">
+    <circle r="24" fill="#fde68a" stroke="#78350f" stroke-width="2.5"/>
+    <path d="M 0 -18 A 18 18 0 1 1 -16 4 A 11 11 0 1 1 2 8 A 6 6 0 1 1 0 -4" fill="none" stroke="#92400e" stroke-width="2.5"/>
+  </g>
+  <!-- サンゴ -->
+  <g transform="translate(320,296)" stroke="#fda4af" stroke-width="5" stroke-linecap="round" fill="none">
+    <line x1="0" y1="22" x2="0" y2="-16"/>
+    <line x1="0" y1="4" x2="-18" y2="-14"/>
+    <line x1="0" y1="0" x2="18" y2="-16"/>
+    <line x1="-10" y1="-6" x2="-22" y2="-2"/>
+  </g>
+
+  <text x="238" y="362" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="14" font-weight="700" fill="#fde68a">↑ 上の層ほど新しい ／ 下の層ほど古い ↓</text>
+
+  <!-- 右側ラベル解説カード -->
+  <g font-family="Noto Sans JP, BIZ UDPGothic, sans-serif">
+    <rect x="448" y="96" width="244" height="58" rx="10" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="466" y="120" font-size="14" font-weight="700" fill="#fde68a">れき岩（粒 2mm以上）</text>
+    <text x="466" y="141" font-size="12" fill="#cbd5e1">丸みのある石が多い</text>
+
+    <rect x="448" y="162" width="244" height="54" rx="10" fill="#1e293b" stroke="#fb923c" stroke-width="1.5"/>
+    <text x="466" y="185" font-size="14" font-weight="700" fill="#fdba74">砂岩（中くらいの粒）</text>
+    <text x="466" y="205" font-size="12" fill="#cbd5e1">水で運ばれた砂が固まる</text>
+
+    <rect x="448" y="224" width="244" height="50" rx="10" fill="#1e293b" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="466" y="247" font-size="13.5" font-weight="700" fill="#f8fafc">かぎ層（火山灰）</text>
+    <text x="466" y="265" font-size="11.5" fill="#cbd5e1">離れた地層をくらべる目印！</text>
+
+    <rect x="448" y="282" width="244" height="90" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="466" y="305" font-size="13.5" font-weight="700" fill="#7dd3fc">2種類の化石</text>
+    <text x="466" y="328" font-size="12" fill="#fde68a">● アンモナイト：示準化石（中生代）</text>
+    <text x="466" y="350" font-size="12" fill="#fda4af">● サンゴ：示相化石（暖かい浅い海）</text>
+  </g>
+</svg>

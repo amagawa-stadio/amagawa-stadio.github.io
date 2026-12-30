@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" width="720" height="410" role="img" aria-label="大気圧・高気圧・低気圧と風の向き">
+  <rect width="720" height="410" rx="18" fill="#0f172a"/>
+  <rect x="2" y="2" width="716" height="406" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+  <rect x="135" y="16" width="450" height="38" rx="19" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="360" y="42" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18.5" font-weight="700" fill="#f8fafc">大気圧・高気圧・低気圧と風の向き</text>
+  <rect x="30" y="76" width="312" height="276" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-width="2.2"/>
+  <text x="186" y="112" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18" font-weight="700" fill="#38bdf8">高気圧（High）</text>
+  <line x1="56" y1="128" x2="316" y2="128" stroke="#38bdf8" stroke-width="1.2" opacity="0.5"/>
+  <text x="186" y="160" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">まわりより気圧が高い</text>
+  <text x="186" y="190" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・下降気流が起きる</text>
+  <text x="186" y="220" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・雲が消えて晴れやすい！</text>
+  <text x="186" y="250" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・北半球では時計回りに</text>
+  <text x="186" y="280" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">　風がふき出す</text>
+  <text x="186" y="310" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">1気圧 ＝ 1013 hPa</text>
+
+  <rect x="378" y="76" width="312" height="276" rx="15" fill="#1e293b" stroke="#fb7185" stroke-width="2.2"/>
+  <text x="534" y="112" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18" font-weight="700" fill="#fb7185">低気圧（Low）</text>
+  <line x1="404" y1="128" x2="664" y2="128" stroke="#fb7185" stroke-width="1.2" opacity="0.5"/>
+  <text x="534" y="160" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">まわりより気圧が低い</text>
+  <text x="534" y="190" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・上昇気流が起きる</text>
+  <text x="534" y="220" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・雲ができて雨になりやすい！</text>
+  <text x="534" y="250" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・北半球では反時計回りに</text>
+  <text x="534" y="280" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">　風がふきこむ</text>
+  <text x="534" y="310" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">等圧線がせまい＝風が強い</text>
+  <circle cx="360" cy="214" r="24" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
+  <text x="360" y="220" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="14" font-weight="700" fill="#fde68a">風</text>
+  <rect x="76" y="366" width="568" height="30" rx="15" fill="rgba(15,23,42,0.9)" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="360" y="386" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">風はいつでも「高気圧 → 低気圧」の向きにふく！</text>
+</svg>

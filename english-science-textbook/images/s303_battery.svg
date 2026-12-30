@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" width="720" height="410" role="img" aria-label="ダニエル電池のしくみ（イオン化傾向）">
+  <rect width="720" height="410" rx="18" fill="#0f172a"/>
+  <rect x="2" y="2" width="716" height="406" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+  <rect x="135" y="16" width="450" height="38" rx="19" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="360" y="42" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18.5" font-weight="700" fill="#f8fafc">ダニエル電池のしくみ（イオン化傾向）</text>
+  <rect x="44" y="88" width="276" height="246" rx="14" fill="rgba(56,189,248,0.12)" stroke="#38bdf8" stroke-width="2"/>
+  <text x="182" y="118" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="16" font-weight="700" fill="#7dd3fc">−極（亜鉛 Zn）</text>
+  <rect x="150" y="138" width="64" height="118" rx="6" fill="#94a3b8" stroke="#f8fafc" stroke-width="2"/>
+  <text x="182" y="204" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Zn</text>
+  <text x="182" y="286" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#e2e8f0">とけて Zn²⁺ になる</text>
+  <text x="182" y="310" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="12.5" fill="#fde68a">電子(e⁻)を送り出す！</text>
+
+  <rect x="400" y="88" width="276" height="246" rx="14" fill="rgba(251,146,60,0.12)" stroke="#fb923c" stroke-width="2"/>
+  <text x="538" y="118" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="16" font-weight="700" fill="#fdba74">＋極（銅 Cu）</text>
+  <rect x="506" y="138" width="64" height="118" rx="6" fill="#ea580c" stroke="#fed7aa" stroke-width="2"/>
+  <text x="538" y="204" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="18" font-weight="700" fill="#fff">Cu</text>
+  <text x="538" y="286" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#e2e8f0">Cu²⁺ が電子を受けとる</text>
+  <text x="538" y="310" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="12.5" fill="#fed7aa">銅が付着する！</text>
+
+  <!-- 導線・電子向き -->
+  <path d="M 182 138 L 182 70 L 538 70 L 538 138" fill="none" stroke="#fde68a" stroke-width="4"/>
+  <rect x="275" y="54" width="170" height="28" rx="14" fill="#78350f" stroke="#fde68a" stroke-width="1.5"/>
+  <text x="360" y="73" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" font-weight="700" fill="#fef3c7">電子 e⁻ → （電流は ←）</text>
+
+  <!-- セロハン -->
+  <rect x="348" y="132" width="24" height="186" rx="6" fill="#475569" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="360" y="346" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="12" fill="#cbd5e1">素焼き・セロハン</text>
+  <rect x="76" y="366" width="568" height="30" rx="15" fill="rgba(15,23,42,0.9)" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="360" y="386" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">イオンになりやすい金属（Zn）が−極、なりにくい金属（Cu）が＋極</text>
+</svg>

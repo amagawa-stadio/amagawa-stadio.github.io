@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" width="720" height="410" role="img" aria-label="太陽系（岩石惑星 vs 巨大ガス惑星）">
+  <rect width="720" height="410" rx="18" fill="#0f172a"/>
+  <rect x="2" y="2" width="716" height="406" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+  <rect x="135" y="16" width="450" height="38" rx="19" fill="#1e293b" stroke="#fb923c" stroke-width="2"/>
+  <text x="360" y="42" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18.5" font-weight="700" fill="#f8fafc">太陽系（岩石惑星 vs 巨大ガス惑星）</text>
+  <rect x="34" y="84" width="652" height="252" rx="14" fill="#1e293b" stroke="#fb923c" stroke-width="2"/>
+  <!-- 太陽 -->
+  <circle cx="84" cy="204" r="38" fill="#f97316" stroke="#fde68a" stroke-width="3"/>
+  <text x="84" y="210" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="14" font-weight="700" fill="#fff">太陽</text>
+  <!-- 8惑星 -->
+  <g font-family="Noto Sans JP, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#e2e8f0">
+    <circle cx="152" cy="204" r="8" fill="#94a3b8"/><text x="152" y="236">水星</text>
+    <circle cx="198" cy="204" r="13" fill="#fcd34d"/><text x="198" y="236">金星</text>
+    <circle cx="250" cy="204" r="14" fill="#38bdf8"/><text x="250" y="236">地球</text>
+    <circle cx="300" cy="204" r="10" fill="#f87171"/><text x="300" y="236">火星</text>
+
+    <circle cx="386" cy="204" r="32" fill="#d97706" stroke="#fde68a" stroke-width="1.5"/><text x="386" y="256">木星</text>
+    <ellipse cx="478" cy="204" rx="40" ry="9" fill="none" stroke="#fde68a" stroke-width="3.5"/>
+    <circle cx="478" cy="204" r="24" fill="#eab308"/><text x="478" y="256">土星</text>
+    <circle cx="566" cy="204" r="18" fill="#22d3ee"/><text x="566" y="246">天王星</text>
+    <circle cx="630" cy="204" r="17" fill="#3b82f6"/><text x="630" y="246">海王星</text>
+  </g>
+  <!-- グループ線 -->
+  <line x1="138" y1="286" x2="314" y2="286" stroke="#34d399" stroke-width="3"/>
+  <text x="226" y="310" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" font-weight="700" fill="#6ee7b7">地球型惑星（小型・岩石・密度大）</text>
+  <line x1="354" y1="286" x2="646" y2="286" stroke="#38bdf8" stroke-width="3"/>
+  <text x="500" y="310" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" font-weight="700" fill="#7dd3fc">木星型惑星（大型・ガス・密度小）</text>
+  <rect x="76" y="366" width="568" height="30" rx="15" fill="rgba(15,23,42,0.9)" stroke="#fb923c" stroke-width="1.4"/>
+  <text x="360" y="386" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">自ら光る星＝恒星（太陽） ／ まわりを回る星＝惑星（8個）</text>
+</svg>

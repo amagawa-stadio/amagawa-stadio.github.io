@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" width="720" height="410" role="img" aria-label="オームの法則・直列回路と並列回路">
+  <rect width="720" height="410" rx="18" fill="#0f172a"/>
+  <rect x="2" y="2" width="716" height="406" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+  <rect x="135" y="16" width="450" height="38" rx="19" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+  <text x="360" y="42" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18.5" font-weight="700" fill="#f8fafc">オームの法則・直列回路と並列回路</text>
+  <rect x="34" y="76" width="290" height="270" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="2.2"/>
+  <text x="179" y="106" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="17" font-weight="700" fill="#fde68a">オームの法則（V = I × R）</text>
+  <polygon points="179,136 86,282 272,282" fill="rgba(251,191,36,0.12)" stroke="#fbbf24" stroke-width="3"/>
+  <line x1="132" y1="209" x2="226" y2="209" stroke="#fbbf24" stroke-width="2.5"/>
+  <line x1="179" y1="209" x2="179" y2="282" stroke="#fbbf24" stroke-width="2.5"/>
+  <text x="179" y="190" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="24" font-weight="700" fill="#f8fafc">V（電圧）</text>
+  <text x="142" y="256" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="22" font-weight="700" fill="#7dd3fc">I</text>
+  <text x="216" y="256" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="22" font-weight="700" fill="#6ee7b7">R</text>
+  <text x="179" y="318" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#e2e8f0">V(V)＝I(A)×R(Ω) ／ R＝V÷I</text>
+
+  <rect x="346" y="76" width="340" height="270" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="516" y="106" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="17" font-weight="700" fill="#7dd3fc">直列回路 vs 並列回路</text>
+  <g font-family="Noto Sans JP, sans-serif" font-size="13.5" fill="#f8fafc">
+    <text x="368" y="146" font-weight="700" fill="#fbbf24">● 直列回路（1本道）</text>
+    <text x="380" y="172" fill="#e2e8f0">・電流：どこも同じ</text>
+    <text x="380" y="196" fill="#e2e8f0">・電圧：それぞれの和（足し算）</text>
+    <text x="380" y="220" fill="#e2e8f0">・抵抗：R₁ ＋ R₂（大きくなる）</text>
+
+    <text x="368" y="258" font-weight="700" fill="#6ee7b7">● 並列回路（枝分かれ）</text>
+    <text x="380" y="284" fill="#e2e8f0">・電流：それぞれの和（足し算）</text>
+    <text x="380" y="308" fill="#e2e8f0">・電圧：どこも同じ</text>
+    <text x="380" y="332" fill="#e2e8f0">・全体の抵抗：小さくなる！</text>
+  </g>
+  <rect x="76" y="366" width="568" height="30" rx="15" fill="rgba(15,23,42,0.9)" stroke="#fbbf24" stroke-width="1.4"/>
+  <text x="360" y="386" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">電流計は直列につなぐ ／ 電圧計は並列につなぐ</text>
+</svg>

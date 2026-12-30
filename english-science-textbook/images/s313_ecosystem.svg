@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" width="720" height="410" role="img" aria-label="生態系と食物連鎖・分解者">
+  <rect width="720" height="410" rx="18" fill="#0f172a"/>
+  <rect x="2" y="2" width="716" height="406" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+  <rect x="135" y="16" width="450" height="38" rx="19" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+  <text x="360" y="42" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18.5" font-weight="700" fill="#f8fafc">生態系と食物連鎖・分解者</text>
+  <rect x="34" y="84" width="652" height="252" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+  <g font-family="Noto Sans JP, sans-serif" text-anchor="middle">
+    <rect x="64" y="128" width="166" height="84" rx="12" fill="#065f46" stroke="#34d399" stroke-width="2"/>
+    <text x="147" y="160" font-size="16" font-weight="700" fill="#d1fae5">生産者</text>
+    <text x="147" y="188" font-size="12.5" fill="#a7f3d0">植物（光合成で生産）</text>
+
+    <text x="254" y="178" font-size="22" font-weight="700" fill="#fde68a">→</text>
+
+    <rect x="278" y="128" width="166" height="84" rx="12" fill="#78350f" stroke="#fbbf24" stroke-width="2"/>
+    <text x="361" y="160" font-size="16" font-weight="700" fill="#fef3c7">消費者</text>
+    <text x="361" y="188" font-size="12.5" fill="#fde68a">草食・肉食動物</text>
+
+    <text x="468" y="178" font-size="22" font-weight="700" fill="#fde68a">→</text>
+
+    <rect x="492" y="128" width="166" height="84" rx="12" fill="#581c87" stroke="#c084fc" stroke-width="2"/>
+    <text x="575" y="160" font-size="16" font-weight="700" fill="#f3e8ff">分解者</text>
+    <text x="575" y="188" font-size="12.5" fill="#e9d5ff">菌類・細菌類（微生物）</text>
+
+    <path d="M 575 212 L 575 278 L 147 278 L 147 216" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="7 5"/>
+    <rect x="234" y="256" width="252" height="36" rx="18" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="360" y="279" font-size="13" font-weight="700" fill="#e0f2fe">無機物（水・CO₂・養分）が循環！</text>
+  </g>
+  <rect x="76" y="366" width="568" height="30" rx="15" fill="rgba(15,23,42,0.9)" stroke="#34d399" stroke-width="1.4"/>
+  <text x="360" y="386" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">生態系のピラミッド：数量は 生産者 ＞ 草食動物 ＞ 肉食動物</text>
+</svg>

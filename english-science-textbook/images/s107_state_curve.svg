@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="水の状態変化と加熱曲線">
+  <rect width="720" height="420" rx="18" fill="#0f172a"/>
+  <rect x="2" y="2" width="716" height="416" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- タイトル -->
+  <rect x="145" y="16" width="430" height="38" rx="19" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+  <text x="360" y="42" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="19" font-weight="700" fill="#f8fafc">水の状態変化（融点 0℃ ・ 沸点 100℃）</text>
+
+  <!-- 軸 -->
+  <line x1="100" y1="322" x2="650" y2="322" stroke="#94a3b8" stroke-width="2.5"/>
+  <line x1="100" y1="84" x2="100" y2="322" stroke="#94a3b8" stroke-width="2.5"/>
+
+  <!-- 温度基準点線 -->
+  <line x1="100" y1="262" x2="640" y2="262" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6 5" opacity="0.65"/>
+  <line x1="100" y1="138" x2="640" y2="138" stroke="#fb923c" stroke-width="1.5" stroke-dasharray="6 5" opacity="0.65"/>
+
+  <text x="90" y="267" text-anchor="end" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="14" font-weight="700" fill="#7dd3fc">0℃</text>
+  <text x="90" y="143" text-anchor="end" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="14" font-weight="700" fill="#fdba74">100℃</text>
+  <text x="38" y="206" transform="rotate(-90 38 206)" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="14" font-weight="700" fill="#e2e8f0">温度 (℃)</text>
+  <text x="375" y="352" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="14" font-weight="700" fill="#e2e8f0">加熱した時間 →</text>
+
+  <!-- 加熱折れ線 -->
+  <polyline points="110,308 180,262 290,262 420,138 565,138 635,96" fill="none" stroke="#34d399" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- 状態ピルラベル -->
+  <rect x="108" y="218" width="66" height="28" rx="8" fill="#1e3a8a" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="141" y="237" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13" font-weight="700" fill="#dbeafe">固体</text>
+
+  <rect x="186" y="274" width="102" height="40" rx="8" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="237" y="292" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13" font-weight="700" fill="#e0f2fe">融点 (0℃)</text>
+  <text x="237" y="308" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="11" fill="#bae6fd">固体＋液体</text>
+
+  <rect x="302" y="182" width="68" height="28" rx="8" fill="#065f46" stroke="#34d399" stroke-width="1.5"/>
+  <text x="336" y="201" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13" font-weight="700" fill="#d1fae5">液体</text>
+
+  <rect x="424" y="88" width="136" height="40" rx="8" fill="#7c2d12" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="492" y="106" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13" font-weight="700" fill="#ffedd5">沸点 (100℃)</text>
+  <text x="492" y="122" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="11" fill="#fed7aa">液体＋気体（沸とう）</text>
+
+  <rect x="572" y="148" width="68" height="28" rx="8" fill="#581c87" stroke="#c084fc" stroke-width="1.5"/>
+  <text x="606" y="167" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13" font-weight="700" fill="#f3e8ff">気体</text>
+
+  <!-- 下部まとめバー -->
+  <rect x="115" y="370" width="490" height="34" rx="17" fill="rgba(52,211,153,0.16)" stroke="#34d399" stroke-width="1.5"/>
+  <text x="360" y="392" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="14" font-weight="700" fill="#a7f3d0">純粋な物質は、融点・沸点のあいだ温度が一定に保たれる！</text>
+</svg>

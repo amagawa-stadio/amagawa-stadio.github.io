@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="音の振幅と振動数の比較波形">
+  <rect width="720" height="420" rx="18" fill="#0f172a"/>
+  <rect x="2" y="2" width="716" height="416" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <rect x="165" y="16" width="390" height="38" rx="19" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="360" y="42" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="19" font-weight="700" fill="#f8fafc">音の波形（大きさ＝振幅 ／ 高さ＝振動数）</text>
+
+  <!-- 上段左: 大きい音 (大振幅) -->
+  <rect x="34" y="72" width="316" height="145" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+  <text x="192" y="99" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="16" font-weight="700" fill="#fde68a">大きい音（振幅が大）</text>
+  <line x1="56" y1="154" x2="328" y2="154" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M 56 154 Q 90 104 124 154 T 192 154 T 260 154 T 328 154" fill="none" stroke="#fbbf24" stroke-width="4"/>
+  <line x1="90" y1="129" x2="90" y2="154" stroke="#f8fafc" stroke-width="2"/>
+  <text x="90" y="205" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="12" fill="#fef3c7">振れ幅（振幅）が大きい</text>
+
+  <!-- 上段右: 小さい音 (小振幅) -->
+  <rect x="370" y="72" width="316" height="145" rx="14" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+  <text x="528" y="99" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="16" font-weight="700" fill="#e2e8f0">小さい音（振幅が小）</text>
+  <line x1="392" y1="154" x2="664" y2="154" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M 392 154 Q 426 132 460 154 T 528 154 T 596 154 T 664 154" fill="none" stroke="#94a3b8" stroke-width="4"/>
+  <text x="528" y="205" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="12" fill="#cbd5e1">振れ幅（振幅）が小さい</text>
+
+  <!-- 下段左: 高い音 (振動数が大・波が多い) -->
+  <rect x="34" y="232" width="316" height="145" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="192" y="259" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="16" font-weight="700" fill="#7dd3fc">高い音（振動数が大）</text>
+  <line x1="56" y1="314" x2="328" y2="314" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M 56 314 Q 73 278 90 314 T 124 314 T 158 314 T 192 314 T 226 314 T 260 314 T 294 314 T 328 314" fill="none" stroke="#38bdf8" stroke-width="3.5"/>
+  <text x="192" y="365" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="12" fill="#bae6fd">1秒間の振動回数（Hz）が多い</text>
+
+  <!-- 下段右: 低い音 (振動数が小・波が少ない) -->
+  <rect x="370" y="232" width="316" height="145" rx="14" fill="#1e293b" stroke="#a855f7" stroke-width="2"/>
+  <text x="528" y="259" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="16" font-weight="700" fill="#e9d5ff">低い音（振動数が小）</text>
+  <line x1="392" y1="314" x2="664" y2="314" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M 392 314 Q 460 272 528 314 T 664 314" fill="none" stroke="#c084fc" stroke-width="4"/>
+  <text x="528" y="365" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="12" fill="#e9d5ff">1秒間の振動回数（Hz）が少ない</text>
+
+  <text x="360" y="403" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="700" fill="#a7f3d0">音の速さ（空気中）：約 340 m/s（距離 ＝ 速さ × 時間）</text>
+</svg>

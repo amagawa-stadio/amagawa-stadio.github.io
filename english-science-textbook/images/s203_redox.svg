@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" width="720" height="410" role="img" aria-label="酸化・還元と化学反応式">
+  <rect width="720" height="410" rx="18" fill="#0f172a"/>
+  <rect x="2" y="2" width="716" height="406" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+  <rect x="135" y="16" width="450" height="38" rx="19" fill="#1e293b" stroke="#fb923c" stroke-width="2"/>
+  <text x="360" y="42" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18.5" font-weight="700" fill="#f8fafc">酸化・還元と化学反応式</text>
+  <rect x="30" y="76" width="312" height="276" rx="15" fill="#1e293b" stroke="#fb7185" stroke-width="2.2"/>
+  <text x="186" y="112" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18" font-weight="700" fill="#fb7185">酸化（Oxidation）</text>
+  <line x1="56" y1="128" x2="316" y2="128" stroke="#fb7185" stroke-width="1.2" opacity="0.5"/>
+  <text x="186" y="160" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">物質 ＋ 酸素 → 酸化物</text>
+  <text x="186" y="190" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・銅＋酸素 → 酸化銅（黒）</text>
+  <text x="186" y="220" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">　2Cu ＋ O₂ → 2CuO</text>
+  <text x="186" y="250" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・マグネシウム＋酸素</text>
+  <text x="186" y="280" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">　2Mg ＋ O₂ → 2MgO</text>
+  <text x="186" y="310" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">激しい酸化 ＝ 燃焼</text>
+
+  <rect x="378" y="76" width="312" height="276" rx="15" fill="#1e293b" stroke="#34d399" stroke-width="2.2"/>
+  <text x="534" y="112" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18" font-weight="700" fill="#34d399">還元（Reduction）</text>
+  <line x1="404" y1="128" x2="664" y2="128" stroke="#34d399" stroke-width="1.2" opacity="0.5"/>
+  <text x="534" y="160" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">酸化物から酸素をうばう</text>
+  <text x="534" y="190" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・酸化銅 ＋ 炭素</text>
+  <text x="534" y="220" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">　2CuO ＋ C → 2Cu ＋ CO₂</text>
+  <text x="534" y="250" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・黒い酸化銅が赤い銅に戻る</text>
+  <text x="534" y="280" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・同時に炭素は酸化される！</text>
+  <text x="534" y="310" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">酸化と還元は同時に起きる</text>
+  <circle cx="360" cy="214" r="24" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
+  <text x="360" y="220" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="14" font-weight="700" fill="#fde68a">同時</text>
+  <rect x="76" y="366" width="568" height="30" rx="15" fill="rgba(15,23,42,0.9)" stroke="#fb923c" stroke-width="1.4"/>
+  <text x="360" y="386" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">化学反応式の鉄則：矢印の左と右で「原子の種類と数」をそろえる！</text>
+</svg>

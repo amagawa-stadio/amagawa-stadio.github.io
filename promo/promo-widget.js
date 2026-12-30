@@ -9,12 +9,23 @@
  */
 (function () {
   const REMOTE_JSON_URL = 'https://amagawa-stadio.github.io/promo/sister-apps.json';
-  const CACHE_KEY = 'amakawa_sister_apps_promo_v13';
+  const CACHE_KEY = 'amakawa_sister_apps_promo_v14';
 
   const FALLBACK_DATA = {
-    updatedAt: '2026-12-29',
+    updatedAt: '2026-12-31',
     heading: '＼ 雨川の旦那 学習アプリシリーズ ／',
     apps: [
+      {
+        id: 'english-science-textbook',
+        isNew: true,
+        badgeText: 'NEW',
+        title: '英文で理科基礎！',
+        subtitle: '中1〜中3 全42章＆タップ拡大図解44枚！赤シート・クイズ・辞書完備',
+        borderColor: '#10b981',
+        icon: 'https://amagawa-stadio.github.io/promo/icons/science_textbook_icon.png?v=20261231',
+        localIcon: 'promo/icons/science_textbook_icon.png',
+        url: 'https://amagawa-stadio.github.io/english-science-textbook/'
+      },
       {
         id: 'english-eiken-listening',
         isNew: true,

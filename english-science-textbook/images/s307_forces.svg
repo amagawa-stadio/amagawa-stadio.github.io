@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" width="720" height="410" role="img" aria-label="力のつり合いと合成・分解（平行四辺形）">
+  <rect width="720" height="410" rx="18" fill="#0f172a"/>
+  <rect x="2" y="2" width="716" height="406" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+  <rect x="135" y="16" width="450" height="38" rx="19" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+  <text x="360" y="42" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18.5" font-weight="700" fill="#f8fafc">力のつり合いと合成・分解（平行四辺形）</text>
+  <rect x="30" y="76" width="312" height="276" rx="15" fill="#1e293b" stroke="#34d399" stroke-width="2.2"/>
+  <text x="186" y="112" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18" font-weight="700" fill="#34d399">2力のつり合い 3条件</text>
+  <line x1="56" y1="128" x2="316" y2="128" stroke="#34d399" stroke-width="1.2" opacity="0.5"/>
+  <text x="186" y="160" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">合力が 0N になり動かない</text>
+  <text x="186" y="190" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">① 2つの力が「同じ大きさ」</text>
+  <text x="186" y="220" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">② 向きが「正反対」</text>
+  <text x="186" y="250" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">③ 「一直線上」にはたらく</text>
+  <text x="186" y="280" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">例：机の上の本</text>
+  <text x="186" y="310" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">（重力と垂直抗力がつり合う）</text>
+
+  <rect x="378" y="76" width="312" height="276" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-width="2.2"/>
+  <text x="534" y="112" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18" font-weight="700" fill="#38bdf8">力の合成と分解</text>
+  <line x1="404" y1="128" x2="664" y2="128" stroke="#38bdf8" stroke-width="1.2" opacity="0.5"/>
+  <text x="534" y="160" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">角度のある2力は対角線！</text>
+  <text x="534" y="190" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・合成：2力の矢印から</text>
+  <text x="534" y="220" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">　平行四辺形を作って対角線へ</text>
+  <text x="534" y="250" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・分解：1つの力を2方向へ</text>
+  <text x="534" y="280" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">　平行四辺形の辺に分ける</text>
+  <text x="534" y="310" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・合力＝同じ効果の1つの力</text>
+  <circle cx="360" cy="214" r="24" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
+  <text x="360" y="220" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="14" font-weight="700" fill="#fde68a">Vector</text>
+  <rect x="76" y="366" width="568" height="30" rx="15" fill="rgba(15,23,42,0.9)" stroke="#fbbf24" stroke-width="1.4"/>
+  <text x="360" y="386" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">角度が広がるほど、2つの力の「合力」は小さくなる！</text>
+</svg>

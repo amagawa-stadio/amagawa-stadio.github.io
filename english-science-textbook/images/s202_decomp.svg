@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" width="720" height="410" role="img" aria-label="化合と分解（電気分解・熱分解）">
+  <rect width="720" height="410" rx="18" fill="#0f172a"/>
+  <rect x="2" y="2" width="716" height="406" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+  <rect x="135" y="16" width="450" height="38" rx="19" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="360" y="42" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18.5" font-weight="700" fill="#f8fafc">化合と分解（電気分解・熱分解）</text>
+  <rect x="30" y="76" width="312" height="276" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-width="2.2"/>
+  <text x="186" y="112" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18" font-weight="700" fill="#38bdf8">水の電気分解</text>
+  <line x1="56" y1="128" x2="316" y2="128" stroke="#38bdf8" stroke-width="1.2" opacity="0.5"/>
+  <text x="186" y="160" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">2H₂O → 2H₂ ＋ O₂</text>
+  <text x="186" y="190" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・陽極（＋）：酸素（1）</text>
+  <text x="186" y="220" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">　→ 線香が激しく燃える</text>
+  <text x="186" y="250" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・陰極（−）：水素（2）</text>
+  <text x="186" y="280" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">　→ マッチでポッと燃える</text>
+  <text x="186" y="310" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">体積比 ＝ 水素2：酸素1</text>
+
+  <rect x="378" y="76" width="312" height="276" rx="15" fill="#1e293b" stroke="#fb923c" stroke-width="2.2"/>
+  <text x="534" y="112" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18" font-weight="700" fill="#fb923c">炭酸水素ナトリウム熱分解</text>
+  <line x1="404" y1="128" x2="664" y2="128" stroke="#fb923c" stroke-width="1.2" opacity="0.5"/>
+  <text x="534" y="160" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">2NaHCO₃ → Na₂CO₃</text>
+  <text x="534" y="190" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">　　　　＋ H₂O ＋ CO₂</text>
+  <text x="534" y="220" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・固体：炭酸ナトリウム</text>
+  <text x="534" y="250" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">　（フェノールフタレイン濃赤）</text>
+  <text x="534" y="280" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・液体：水（青塩化コバルト紙→赤）</text>
+  <text x="534" y="310" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="400" fill="#cbd5e1">・気体：二酸化炭素（石灰水白濁）</text>
+  <circle cx="360" cy="214" r="24" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
+  <text x="360" y="220" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="14" font-weight="700" fill="#fde68a">⇄</text>
+  <rect x="76" y="366" width="568" height="30" rx="15" fill="rgba(15,23,42,0.9)" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="360" y="386" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">分解＝1種類の物質が2種類以上に分かれる ／ 化合＝2種類以上が結びつく</text>
+</svg>

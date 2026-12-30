@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="光の反射の法則の図">
+  <defs>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+    <pattern id="mirrorHatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#475569" stroke-width="2"/>
+    </pattern>
+  </defs>
+
+  <rect width="720" height="420" rx="18" fill="#0f172a"/>
+  <rect x="2" y="2" width="716" height="416" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- タイトル -->
+  <rect x="195" y="18" width="330" height="40" rx="20" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="360" y="45" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">光の反射の法則</text>
+
+  <!-- 平面鏡 -->
+  <rect x="90" y="310" width="540" height="24" fill="url(#mirrorHatch)"/>
+  <line x1="90" y1="310" x2="630" y2="310" stroke="#94a3b8" stroke-width="5"/>
+  <text x="360" y="362" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="18" font-weight="700" fill="#cbd5e1">平面鏡（へいめんきょう）</text>
+
+  <!-- 法線 -->
+  <line x1="360" y1="86" x2="360" y2="310" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="8 7"/>
+  <rect x="275" y="76" width="170" height="30" rx="8" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+  <text x="360" y="97" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0">法線（鏡に垂直）</text>
+
+  <!-- 直角マーク -->
+  <path d="M 360 290 L 380 290 L 380 310" fill="none" stroke="#94a3b8" stroke-width="2"/>
+
+  <!-- 角度の扇形 (入射角45° / 反射角45°) -->
+  <path d="M 360 310 L 360 226 A 84 84 0 0 0 301 251 Z" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M 360 310 L 419 251 A 84 84 0 0 0 360 226 Z" fill="rgba(251,191,36,0.22)" stroke="#fbbf24" stroke-width="2"/>
+
+  <!-- 入射光 (左上から中央) -->
+  <line x1="150" y1="100" x2="262" y2="212" stroke="#38bdf8" stroke-width="5" marker-end="url(#arrowCyan)"/>
+  <line x1="258" y1="208" x2="360" y2="310" stroke="#38bdf8" stroke-width="5"/>
+
+  <!-- 反射光 (中央から右上) -->
+  <line x1="360" y1="310" x2="462" y2="208" stroke="#fbbf24" stroke-width="5" marker-end="url(#arrowAmber)"/>
+  <line x1="458" y1="212" x2="570" y2="100" stroke="#fbbf24" stroke-width="5"/>
+
+  <!-- 反射点 -->
+  <circle cx="360" cy="310" r="7" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>
+
+  <!-- 入射光ラベル -->
+  <rect x="64" y="138" width="166" height="48" rx="12" fill="#0c4a6e" stroke="#38bdf8" stroke-width="2"/>
+  <text x="147" y="160" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="16" font-weight="700" fill="#e0f2fe">入射光</text>
+  <text x="147" y="179" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="12" fill="#bae6fd">にゅうしゃこう</text>
+
+  <!-- 反射光ラベル -->
+  <rect x="490" y="138" width="166" height="48" rx="12" fill="#78350f" stroke="#fbbf24" stroke-width="2"/>
+  <text x="573" y="160" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="16" font-weight="700" fill="#fef3c7">反射光</text>
+  <text x="573" y="179" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="12" fill="#fde68a">はんしゃこう</text>
+
+  <!-- 角度テキスト -->
+  <text x="308" y="218" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="15" font-weight="700" fill="#7dd3fc">入射角</text>
+  <text x="308" y="236" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="14" font-weight="700" fill="#bae6fd">i = 45°</text>
+
+  <text x="415" y="218" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="15" font-weight="700" fill="#fcd34d">反射角</text>
+  <text x="415" y="236" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="14" font-weight="700" fill="#fde68a">r = 45°</text>
+
+  <!-- 下部まとめバー -->
+  <rect x="145" y="376" width="430" height="30" rx="15" fill="rgba(16,185,129,0.2)" stroke="#34d399" stroke-width="1.5"/>
+  <text x="360" y="397" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="16" font-weight="700" fill="#a7f3d0">ポイント：いつでも  入射角 ＝ 反射角（i ＝ r）</text>
+</svg>

@@ -3,9 +3,17 @@
   <!-- ポータルサイト トップページ -->
   <url>
     <loc>https://amagawa-stadio.github.io/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+
+  <!-- 英文で理科基礎！— 英語で読んで覚える 中学理科（中1〜中3 全42章） -->
+  <url>
+    <loc>https://amagawa-stadio.github.io/english-science-textbook/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
   </url>
 
   <!-- クラス別！英検リスニング！（5級〜1級 全7クラス・315問） -->

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" role="img" aria-label="溶解度曲線のグラフ">
+  <rect width="720" height="430" rx="18" fill="#0f172a"/>
+  <rect x="2" y="2" width="716" height="426" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- タイトル -->
+  <rect x="155" y="16" width="410" height="38" rx="19" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="360" y="42" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="19" font-weight="700" fill="#f8fafc">溶解度曲線と再結晶（水100gにとける量）</text>
+
+  <!-- 軸・グリッド (原点: 110, 340 / X: 0~80℃ 幅380px / Y: 0~120g 高さ240px) -->
+  <g stroke="#1e293b" stroke-width="1.5">
+    <line x1="110" y1="300" x2="490" y2="300"/>
+    <line x1="110" y1="260" x2="490" y2="260"/>
+    <line x1="110" y1="220" x2="490" y2="220"/>
+    <line x1="110" y1="180" x2="490" y2="180"/>
+    <line x1="110" y1="140" x2="490" y2="140"/>
+    <line x1="110" y1="100" x2="490" y2="100"/>
+    <line x1="205" y1="100" x2="205" y2="340"/>
+    <line x1="300" y1="100" x2="300" y2="340"/>
+    <line x1="395" y1="100" x2="395" y2="340"/>
+    <line x1="490" y1="100" x2="490" y2="340"/>
+  </g>
+  <line x1="110" y1="340" x2="505" y2="340" stroke="#94a3b8" stroke-width="2.5"/>
+  <line x1="110" y1="90" x2="110" y2="340" stroke="#94a3b8" stroke-width="2.5"/>
+
+  <!-- 目盛り -->
+  <g font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="end">
+    <text x="100" y="344">0</text>
+    <text x="100" y="304">20</text>
+    <text x="100" y="264">40</text>
+    <text x="100" y="224">60</text>
+    <text x="100" y="184">80</text>
+    <text x="100" y="144">100</text>
+    <text x="100" y="104">120</text>
+  </g>
+  <text x="48" y="222" transform="rotate(-90 48 222)" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="14" font-weight="700" fill="#e2e8f0">とける質量 (g)</text>
+  <g font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">
+    <text x="110" y="362">0℃</text>
+    <text x="205" y="362">20℃</text>
+    <text x="300" y="362">40℃</text>
+    <text x="395" y="362">60℃</text>
+    <text x="490" y="362">80℃</text>
+  </g>
+  <text x="300" y="385" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="14" font-weight="700" fill="#e2e8f0">水の温度 (℃)</text>
+
+  <!-- 塩化ナトリウム (ほぼ平ら: 0℃=36g, 80℃=38g) -->
+  <path d="M 110 268 Q 300 266 490 264" fill="none" stroke="#38bdf8" stroke-width="4"/>
+  <!-- 硝酸カリウム (急上昇: 0℃=13g, 20℃=32g, 40℃=64g, 60℃=110g) -->
+  <path d="M 110 314 C 190 296, 250 265, 300 212 C 345 166, 378 140, 395 120" fill="none" stroke="#fb7185" stroke-width="4.5"/>
+
+  <!-- 再結晶の差を強調 (60℃→20℃冷却) -->
+  <line x1="395" y1="120" x2="205" y2="120" stroke="#fbbf24" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="205" y1="120" x2="205" y2="276" stroke="#fbbf24" stroke-width="3.5"/>
+  <circle cx="395" cy="120" r="6" fill="#fb7185" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="205" cy="276" r="6" fill="#fb7185" stroke="#ffffff" stroke-width="2"/>
+
+  <rect x="130" y="160" width="142" height="50" rx="10" fill="rgba(120,53,15,0.88)" stroke="#fbbf24" stroke-width="1.8"/>
+  <text x="201" y="181" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13" font-weight="700" fill="#fde68a">冷やすと析出！</text>
+  <text x="201" y="200" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="12" fill="#fef3c7">110 − 32 ＝ 78g</text>
+
+  <!-- 右側凡例カード -->
+  <rect x="515" y="96" width="182" height="190" rx="14" fill="#1e293b" stroke="#475569" stroke-width="1.8"/>
+  <text x="606" y="124" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">物質ごとのちがい</text>
+
+  <line x1="532" y1="150" x2="564" y2="150" stroke="#fb7185" stroke-width="4.5"/>
+  <text x="572" y="155" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13" font-weight="700" fill="#fda4af">硝酸カリウム</text>
+  <text x="532" y="176" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="11.5" fill="#cbd5e1">温度で大きく変わる</text>
+  <text x="532" y="193" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="11.5" fill="#fde68a">→ 冷やして再結晶！</text>
+
+  <line x1="532" y1="224" x2="564" y2="224" stroke="#38bdf8" stroke-width="4.5"/>
+  <text x="572" y="229" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13" font-weight="700" fill="#7dd3fc">塩化ナトリウム</text>
+  <text x="532" y="250" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="11.5" fill="#cbd5e1">温度であまり変わらない</text>
+  <text x="532" y="267" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="11.5" fill="#7dd3fc">→ 蒸発させてとり出す</text>
+
+  <rect x="130" y="395" width="460" height="26" rx="13" fill="rgba(56,189,248,0.16)" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="360" y="413" text-anchor="middle" font-family="Noto Sans JP, BIZ UDPGothic, sans-serif" font-size="13.5" font-weight="700" fill="#bae6fd">飽和（ほうわ）＝ もうそれ以上とけなくなった状態</text>
+</svg>
